@@ -1,6 +1,6 @@
 ---
 name: prompting-management-26q4
-description: "Write, audit or revise task prompts, system instructions and agent skills when the user asks for help with prompting."
+description: "Write, audit or revise task prompts, system instructions and agent skills for help with prompting."
 version: 0.3.0
 author: Xipong, Hermes Agent
 license: MIT
